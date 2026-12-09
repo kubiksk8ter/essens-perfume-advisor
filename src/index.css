@@ -1,14 +1,33 @@
-body {
-  margin: 0;
-  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+@import '@fontsource/roboto/400.css';
+@import '@fontsource/roboto/500.css';
+@import '@fontsource/roboto/700.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Roboto', sans-serif;
+
+  --color-essens-blue: #002e5d;
+  --color-essens-pink: #dc0069;
+  --color-essens-light-blue: #eff5fa;
+  --color-essens-border: #ecf0f3;
 }
 
-main {
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 0 16px;
-  text-align: center;
+@layer components {
+  .page {
+    @apply flex min-h-svh items-center justify-center bg-essens-light-blue px-4;
+  }
+
+  .title {
+    @apply text-4xl font-bold text-essens-blue sm:text-5xl;
+  }
+
+  .text {
+    @apply max-w-md text-gray-700;
+  }
+
+  .btn-primary {
+    @apply cursor-pointer border border-essens-blue bg-essens-blue px-4 py-1 font-medium text-white transition-colors;
+    @apply hover:bg-white hover:text-essens-blue;
+    @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-essens-pink;
+  }
 }

@@ -21,13 +21,40 @@
     @apply text-4xl font-bold text-essens-blue sm:text-5xl;
   }
 
+  .subtitle {
+    @apply text-2xl font-bold text-essens-blue focus:outline-none;
+  }
+
   .text {
     @apply max-w-md text-gray-700;
+  }
+
+  .error {
+    @apply font-medium text-essens-pink;
+  }
+
+  .option {
+    @apply block cursor-pointer border border-essens-border bg-white px-4 py-3 text-center text-essens-blue transition-colors;
+    @apply hover:border-essens-blue;
+  }
+
+  input:checked + .option {
+    @apply border-essens-blue bg-essens-blue text-white;
+  }
+
+  input:focus-visible + .option {
+    @apply outline-2 outline-offset-2 outline-essens-pink;
   }
 
   .btn-primary {
     @apply cursor-pointer border border-essens-blue bg-essens-blue px-4 py-1 font-medium text-white transition-colors;
     @apply hover:bg-white hover:text-essens-blue;
+    @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-essens-pink;
+  }
+
+  .btn-secondary {
+    @apply cursor-pointer border border-essens-blue bg-white px-4 py-1 font-medium text-essens-blue transition-colors;
+    @apply hover:bg-essens-blue hover:text-white;
     @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-essens-pink;
   }
 }

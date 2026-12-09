@@ -1,0 +1,9 @@
+{
+  "app": {
+    "title": "Essens perfume advisor"
+  },
+  "intro": {
+    "description": "Odpověz na pár krátkých otázek a my ti doporučíme parfémy ESSENS, které ti sednou.",
+    "start": "Začít výběr"
+  }
+}

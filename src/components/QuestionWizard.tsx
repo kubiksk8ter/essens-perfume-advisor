@@ -1,7 +1,7 @@
-import { useTranslation } from 'react-i18next'
 import { Navigate, useNavigate, useParams } from 'react-router'
-import { questions } from '../data/questions'
-import type { Answers, OptionValue, QuestionId } from '../data/questions'
+import { questions } from '../data/questions/questions'
+import type { Answers, OptionValue, QuestionId } from '../data/questions/questions'
+import { useLanguage } from '../hooks/useLanguage'
 import QuestionStep from './QuestionStep'
 
 type QuestionWizardProps = {
@@ -10,7 +10,7 @@ type QuestionWizardProps = {
 }
 
 function QuestionWizard({ answers, onAnswer }: QuestionWizardProps) {
-  const { t } = useTranslation()
+  const language = useLanguage()
   const navigate = useNavigate()
   const { questionId } = useParams()
 
@@ -29,21 +29,21 @@ function QuestionWizard({ answers, onAnswer }: QuestionWizardProps) {
   }
 
   const currentQuestion = questions[stepIndex]
-  const options: readonly OptionValue[] = currentQuestion.options
 
   function handleNext() {
-    // The last step has no action yet, the results screen comes later
-    if (isLast) return
-    navigate(`/quiz/${questions[stepIndex + 1].id}`)
+    navigate(isLast ? '/result' : `/quiz/${questions[stepIndex + 1].id}`)
   }
 
   return (
     // key remounts the step, so its validation state and focus reset for every question
     <QuestionStep
       key={currentQuestion.id}
-      title={t(`questions.${currentQuestion.id}`)}
+      title={currentQuestion.label[language]}
       name={currentQuestion.id}
-      options={options.map((value) => ({ value, label: t(`options.${value}`) }))}
+      options={currentQuestion.options.map((option) => ({
+        value: option.value,
+        label: option.label[language],
+      }))}
       value={answers[currentQuestion.id]}
       step={stepIndex + 1}
       totalSteps={questions.length}

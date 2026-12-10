@@ -14,7 +14,7 @@
 
 @layer components {
   .page {
-    @apply flex min-h-svh items-center justify-center bg-essens-light-blue px-4;
+    @apply flex min-h-svh items-center justify-center bg-essens-light-blue px-4 py-8;
   }
 
   .title {

@@ -2,6 +2,17 @@
 
 An interactive perfume advisor: the customer answers a few questions and gets perfume recommendations.
 
+## Contents
+
+- [Tech stack](#tech-stack)
+- [Getting started](#getting-started)
+- [Scripts](#scripts)
+- [Project structure](#project-structure)
+- [Routes](#routes)
+- [Product data](#product-data)
+- [Adding a question](#adding-a-question)
+- [Use of AI](#use-of-ai)
+
 ## Tech stack
 
 - React 19, TypeScript, Vite
@@ -30,25 +41,49 @@ npm run dev
 
 ## Project structure
 
-| Path                            | Purpose                                                 |
-| ------------------------------- | ------------------------------------------------------- |
-| `src/data/questions.ts`         | Questions and their options                             |
-| `src/locales/cs.json`           | All texts shown in the UI                               |
-| `src/components/QuestionWizard` | Holds the current step and answers, navigates the steps |
-| `src/components/QuestionStep`   | Reusable form step with validation                      |
-| `src/components/OptionCard`     | One selectable option (a radio button styled as a card) |
-| `src/index.css`                 | Theme colors and global classes (`btn-primary`, ...)    |
+| Path                                | Purpose                                                 |
+| ----------------------------------- | ------------------------------------------------------- |
+| `src/data/questions/questions.json` | Questions, options and their texts per language (`cs`)  |
+| `src/data/questions/questions.ts`   | Types of the questions and answers                      |
+| `src/data/products/products.json`   | Products, their texts and prices per language (`cs`)    |
+| `src/data/products/products.ts`     | Type of a product                                       |
+| `src/locales/cs.json`               | All texts shown in the UI                               |
+| `src/utils/recommend.ts`            | Picks the recommended products from the answers         |
+| `src/components/QuestionWizard`     | Holds the current step and answers, navigates the steps |
+| `src/components/QuestionStep`       | Reusable form step with validation                      |
+| `src/components/OptionCard`         | One selectable option (a radio button styled as a card) |
+| `src/components/Results`            | Results screen with the recommended products            |
+| `src/components/ProductCard`        | Photo, name, description and price of one product       |
+| `public/images/products`            | Two bottle images, one for women and one for men        |
+| `src/index.css`                     | Theme colors and global classes (`btn-primary`, ...)    |
 
 ## Routes
 
-| Route               | Screen                   |
-| ------------------- | ------------------------ |
-| `/`                 | Intro                    |
-| `/quiz/:questionId` | One question of the quiz |
+| Route               | Screen                                   |
+| ------------------- | ---------------------------------------- |
+| `/`                 | Intro                                    |
+| `/quiz/:questionId` | One question of the quiz                 |
+| `/result`           | Recommended products (needs all answers) |
+
+## Product data
+
+The 20 products (10 women's, 10 men's) are taken from the ESSENS e-shop. Descriptions, prices and
+images are used only for the purpose of this task.
+
+To keep the project small, all women's products share one bottle image and all men's products share
+another one, instead of a separate photo for each product.
+
+Occasion and intensity are not published by ESSENS, so they are **my own estimates** based on the
+fragrance notes. The scent types are mapped from the ESSENS categories (citrus, green and water
+become `fresh`, wood and chypre become `woody`).
 
 ## Adding a question
 
-1. Add the question and its options to `src/data/questions.ts`.
-2. Add its title to `questions` and the option labels to `options` in `src/locales/cs.json`.
+1. Add the question, its options and their texts to `src/data/questions/questions.json`.
+2. Add its id and option values to `OptionValues` in `src/data/questions/questions.ts`.
 
-Option values must be unique across all questions, because labels are looked up by value.
+Option values must be unique across all questions.
+
+## Use of AI
+
+Claude Code was used as a coding assistant.

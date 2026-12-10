@@ -13,26 +13,12 @@
     "finish": "Zobrazit doporučení",
     "required": "Vyber prosím jednu možnost."
   },
-  "questions": {
-    "gender": "Pro koho parfém vybíráš?",
-    "scent": "Jaký typ vůně tě láká?",
-    "occasion": "Na jakou příležitost ho chceš?",
-    "intensity": "Jak intenzivní má vůně být?"
+  "results": {
+    "title": "Doporučujeme ti",
+    "description": "Podle tvých odpovědí jsme vybrali tyto parfémy.",
+    "restart": "Začít znovu"
   },
-  "options": {
-    "women": "Pro ženu",
-    "men": "Pro muže",
-    "floral": "Květinová",
-    "fruity": "Ovocná",
-    "fresh": "Svěží",
-    "woody": "Dřevitá",
-    "oriental": "Orientální",
-    "everyday": "Na každý den",
-    "work": "Do práce",
-    "evening": "Na večer",
-    "special": "Na zvláštní příležitost",
-    "1": "Slabá",
-    "2": "Střední",
-    "3": "Silná"
+  "productCard": {
+    "price": "{{price, currency(currency: CZK; maximumFractionDigits: 0)}}"
   }
 }

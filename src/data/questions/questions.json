@@ -1,0 +1,118 @@
+[
+  {
+    "id": "gender",
+    "label": {
+      "cs": "Pro koho parfém vybíráš?"
+    },
+    "options": [
+      {
+        "value": "women",
+        "label": {
+          "cs": "Pro ženu"
+        }
+      },
+      {
+        "value": "men",
+        "label": {
+          "cs": "Pro muže"
+        }
+      }
+    ]
+  },
+  {
+    "id": "scent",
+    "label": {
+      "cs": "Jaký typ vůně tě láká?"
+    },
+    "options": [
+      {
+        "value": "floral",
+        "label": {
+          "cs": "Květinová"
+        }
+      },
+      {
+        "value": "fruity",
+        "label": {
+          "cs": "Ovocná"
+        }
+      },
+      {
+        "value": "fresh",
+        "label": {
+          "cs": "Svěží"
+        }
+      },
+      {
+        "value": "woody",
+        "label": {
+          "cs": "Dřevitá"
+        }
+      },
+      {
+        "value": "oriental",
+        "label": {
+          "cs": "Orientální"
+        }
+      }
+    ]
+  },
+  {
+    "id": "occasion",
+    "label": {
+      "cs": "Na jakou příležitost ho chceš?"
+    },
+    "options": [
+      {
+        "value": "everyday",
+        "label": {
+          "cs": "Na každý den"
+        }
+      },
+      {
+        "value": "work",
+        "label": {
+          "cs": "Do práce"
+        }
+      },
+      {
+        "value": "evening",
+        "label": {
+          "cs": "Na večer"
+        }
+      },
+      {
+        "value": "special",
+        "label": {
+          "cs": "Na zvláštní příležitost"
+        }
+      }
+    ]
+  },
+  {
+    "id": "intensity",
+    "label": {
+      "cs": "Jak intenzivní má vůně být?"
+    },
+    "options": [
+      {
+        "value": "1",
+        "label": {
+          "cs": "Slabá"
+        }
+      },
+      {
+        "value": "2",
+        "label": {
+          "cs": "Střední"
+        }
+      },
+      {
+        "value": "3",
+        "label": {
+          "cs": "Silná"
+        }
+      }
+    ]
+  }
+]

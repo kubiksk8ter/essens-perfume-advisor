@@ -1,0 +1,342 @@
+[
+  {
+    "id": "w209",
+    "label": {
+      "cs": "Dámský parfém W209"
+    },
+    "description": {
+      "cs": "Jemný sladký mák se snoubí s krémovým fíkem a pudrovým kosatcem. Vůně působí velmi žensky a elegantně."
+    },
+    "gender": "women",
+    "scents": ["floral"],
+    "occasions": ["everyday", "work"],
+    "intensity": 1,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "w205",
+    "label": {
+      "cs": "Dámský parfém W205"
+    },
+    "description": {
+      "cs": "Květinová jemnost se potkává s výraznými dřevitými tóny. Růže a ambra se prolínají s oudem, vanilka, tonka a pižmo přinášejí sladkost."
+    },
+    "gender": "women",
+    "scents": ["floral", "oriental"],
+    "occasions": ["evening", "special"],
+    "intensity": 3,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "w206",
+    "label": {
+      "cs": "Dámský parfém W206"
+    },
+    "description": {
+      "cs": "Slunečné odpoledne a mísa plná čerstvého ovoce. Jahoda, ananas a jablko se propojují s růží, gardénií a jasmínem."
+    },
+    "gender": "women",
+    "scents": ["floral", "fruity"],
+    "occasions": ["everyday"],
+    "intensity": 2,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "w912",
+    "label": {
+      "cs": "Dámský parfém W912"
+    },
+    "description": {
+      "cs": "První nádech přináší svěžest hrušky, citrusů a zázvoru. Poté se rozvíjí pomerančový květ a dřevité tóny s ambrou a pižmem."
+    },
+    "gender": "women",
+    "scents": ["woody", "fruity"],
+    "occasions": ["everyday", "work"],
+    "intensity": 2,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "w185",
+    "label": {
+      "cs": "Dámský parfém W185"
+    },
+    "description": {
+      "cs": "Osvěžující citrusové tóny s květinovými akordy na teplém dřevitém základu. Rovnováha mezi svěžestí a jemnou smyslností."
+    },
+    "gender": "women",
+    "scents": ["fresh", "floral"],
+    "occasions": ["work", "everyday"],
+    "intensity": 2,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "w186",
+    "label": {
+      "cs": "Dámský parfém W186"
+    },
+    "description": {
+      "cs": "Vůně citrusů s nevšední bazalkou podtržená cedrovým dřevem. Přináší vitalitu a osvěžení."
+    },
+    "gender": "women",
+    "scents": ["fresh", "woody"],
+    "occasions": ["everyday", "work"],
+    "intensity": 1,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "w911",
+    "label": {
+      "cs": "Dámský parfém W911"
+    },
+    "description": {
+      "cs": "Osvěžující exploze bergamotu, limetky a pomeranče. Srdce tvoří černý pepř a cedr, základ santalové dřevo, ambra a pižmo."
+    },
+    "gender": "women",
+    "scents": ["woody"],
+    "occasions": ["work", "evening"],
+    "intensity": 2,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "w184",
+    "label": {
+      "cs": "Dámský parfém W184"
+    },
+    "description": {
+      "cs": "Jedinečná kompozice nasládlých ovocných složek spojuje ženskou eleganci, svěžest a sebevědomí na základu dřevitých tónů."
+    },
+    "gender": "women",
+    "scents": ["woody", "fruity"],
+    "occasions": ["everyday", "evening"],
+    "intensity": 2,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "w208",
+    "label": {
+      "cs": "Dámský parfém W208"
+    },
+    "description": {
+      "cs": "Vůně, do které se dá zachumlat. Aromatická levandule a zázvor se spojují s kakaem a výraznou vanilkou."
+    },
+    "gender": "women",
+    "scents": ["oriental"],
+    "occasions": ["evening", "special"],
+    "intensity": 3,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "w183",
+    "label": {
+      "cs": "Dámský parfém W183"
+    },
+    "description": {
+      "cs": "Jednoduchá, minimalistická vůně působí přirozeně a nenásilně. Otevírá se nasládlou ambrou přecházející v dřevité a pudrové tóny."
+    },
+    "gender": "women",
+    "scents": ["oriental"],
+    "occasions": ["everyday", "work"],
+    "intensity": 1,
+    "image": "/images/products/women.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m049",
+    "label": {
+      "cs": "Pánský parfém M049"
+    },
+    "description": {
+      "cs": "Elegantní a minimalistická vůně s jiskřivým citrusovým mixem a chladivou mátou. Květ zázvoru dodává jemný kořeněný nádech."
+    },
+    "gender": "men",
+    "scents": ["fresh"],
+    "occasions": ["everyday", "work"],
+    "intensity": 1,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m047",
+    "label": {
+      "cs": "Pánský parfém M047"
+    },
+    "description": {
+      "cs": "Hravá a moderní vůně spojující svěžest citrusů s jemnou sladkostí a teplem. Ideální na jarní a letní dny."
+    },
+    "gender": "men",
+    "scents": ["fresh"],
+    "occasions": ["everyday"],
+    "intensity": 2,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m048",
+    "label": {
+      "cs": "Pánský parfém M048"
+    },
+    "description": {
+      "cs": "Svěží citrusovo-ovocná vůně s hořkosladkou čokoládou a ostrým pepřem na hřejivém základu z ambry a dřeva."
+    },
+    "gender": "men",
+    "scents": ["fresh", "fruity"],
+    "occasions": ["evening", "special"],
+    "intensity": 2,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m051",
+    "label": {
+      "cs": "Pánský parfém M051"
+    },
+    "description": {
+      "cs": "Elegantní a sebevědomá vůně, která není příliš dominantní. Svěží bergamot a geranium s hřejivým základem z ambry, tonky a vanilky."
+    },
+    "gender": "men",
+    "scents": ["woody"],
+    "occasions": ["work", "evening"],
+    "intensity": 2,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m045",
+    "label": {
+      "cs": "Pánský parfém M045"
+    },
+    "description": {
+      "cs": "Levandule a citron přinášejí svěžest a energii. Jablečné akordy se zemitým a kouřovým tónem dodávají vůni dřevitý, jemně kořeněný charakter."
+    },
+    "gender": "men",
+    "scents": ["woody"],
+    "occasions": ["everyday", "work"],
+    "intensity": 2,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m053",
+    "label": {
+      "cs": "Pánský parfém M053"
+    },
+    "description": {
+      "cs": "Vůně jako večer, kdy se město pomalu rozsvěcí. Svěží citrusy se pojí s hřejivým karamelem a tonkou, cedrové dřevo s ambrou zanechává výraznou stopu."
+    },
+    "gender": "men",
+    "scents": ["oriental"],
+    "occasions": ["evening", "special"],
+    "intensity": 3,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m041",
+    "label": {
+      "cs": "Pánský parfém M041"
+    },
+    "description": {
+      "cs": "Nadrzlý charakter s nádechem elegance a orientu. Bergamot a pepř v úvodu, smyslná tonka, kakao a ambrové dřevo v základu."
+    },
+    "gender": "men",
+    "scents": ["oriental"],
+    "occasions": ["evening", "special"],
+    "intensity": 3,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m905",
+    "label": {
+      "cs": "Pánský parfém M905"
+    },
+    "description": {
+      "cs": "Vůně inspirovaná zelenými loukami a ovocnými tóny se rozvíjí do smyslného závoje s kořeněnou vanilkou, ambrou a pižmem."
+    },
+    "gender": "men",
+    "scents": ["oriental", "fruity"],
+    "occasions": ["everyday"],
+    "intensity": 2,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m904",
+    "label": {
+      "cs": "Pánský parfém M904"
+    },
+    "description": {
+      "cs": "Citrusová svěžest s květinovou dohrou. Dřevitý základ dodává celé kompozici hloubku a smyslnost."
+    },
+    "gender": "men",
+    "scents": ["fresh", "fruity", "woody"],
+    "occasions": ["work", "everyday"],
+    "intensity": 2,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  },
+  {
+    "id": "m050",
+    "label": {
+      "cs": "Pánský parfém M050"
+    },
+    "description": {
+      "cs": "Elegantní, jemně kořenitá vůně propojující pudrovou sladkost a lehkou svěžest. Pro ty, kteří touží po doteku luxusu a čistoty."
+    },
+    "gender": "men",
+    "scents": ["oriental", "floral"],
+    "occasions": ["work", "special"],
+    "intensity": 1,
+    "image": "/images/products/men.png",
+    "price": {
+      "cs": 635
+    }
+  }
+]

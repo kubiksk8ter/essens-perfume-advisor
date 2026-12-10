@@ -1,6 +1,7 @@
-import { useEffect, useId, useRef, useState } from 'react'
+import { useId, useState } from 'react'
 import type { SubmitEvent } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useFocusOnMount } from '../hooks/useFocusOnMount'
 import OptionCard from './OptionCard'
 
 type Option = {
@@ -36,15 +37,10 @@ function QuestionStep({
   const { t } = useTranslation()
   const titleId = useId()
   const errorId = useId()
-  const titleRef = useRef<HTMLHeadingElement>(null)
+  const titleRef = useFocusOnMount<HTMLHeadingElement>()
   const [submitted, setSubmitted] = useState(false)
 
   const showError = submitted && value === undefined
-
-  // Move focus to the question so screen reader users hear the new step
-  useEffect(() => {
-    titleRef.current?.focus()
-  }, [])
 
   function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault()

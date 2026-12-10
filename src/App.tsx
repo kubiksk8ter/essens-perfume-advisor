@@ -3,13 +3,16 @@ import { useTranslation } from 'react-i18next'
 import { Navigate, Route, Routes, useNavigate } from 'react-router'
 import Intro from './components/Intro'
 import QuestionWizard from './components/QuestionWizard'
-import { questions } from './data/questions'
-import type { Answers, OptionValue, QuestionId } from './data/questions'
+import Results from './components/Results'
+import { questions } from './data/questions/questions'
+import type { Answers, OptionValue, QuestionId } from './data/questions/questions'
 
 function App() {
   const { t, i18n } = useTranslation()
   const navigate = useNavigate()
   const [answers, setAnswers] = useState<Answers>({})
+
+  const isComplete = questions.every((question) => answers[question.id] !== undefined)
 
   useEffect(() => {
     document.title = t('app.title')
@@ -20,6 +23,11 @@ function App() {
     setAnswers((current) => ({ ...current, [questionId]: value }))
   }
 
+  function handleRestart() {
+    setAnswers({})
+    navigate('/')
+  }
+
   return (
     <main className="page">
       <Routes>
@@ -27,6 +35,16 @@ function App() {
         <Route
           path="/quiz/:questionId"
           element={<QuestionWizard answers={answers} onAnswer={handleAnswer} />}
+        />
+        <Route
+          path="/result"
+          element={
+            isComplete ? (
+              <Results answers={answers} onRestart={handleRestart} />
+            ) : (
+              <Navigate to="/" replace />
+            )
+          }
         />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

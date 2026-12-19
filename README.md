@@ -7,6 +7,7 @@ An interactive perfume advisor: the customer answers a few questions and gets pe
 - [Tech stack](#tech-stack)
 - [Getting started](#getting-started)
 - [Scripts](#scripts)
+- [Tests](#tests)
 - [Project structure](#project-structure)
 - [Routes](#routes)
 - [Product data](#product-data)
@@ -20,6 +21,7 @@ An interactive perfume advisor: the customer answers a few questions and gets pe
 - React Router for the screens
 - react-i18next for texts (Czech for now)
 - oxlint and oxfmt for linting and formatting
+- Vitest for unit tests and Playwright for end-to-end tests
 
 ## Getting started
 
@@ -27,6 +29,9 @@ An interactive perfume advisor: the customer answers a few questions and gets pe
 npm install
 npm run dev
 ```
+
+To run the end-to-end tests, install the Playwright browser once with
+`npx playwright install chromium`.
 
 ## Scripts
 
@@ -36,8 +41,18 @@ npm run dev
 | `npm run build`        | Type-checks and creates a production build |
 | `npm run preview`      | Serves the production build locally        |
 | `npm run lint`         | Lints the code with oxlint                 |
+| `npm test`             | Runs the unit tests with Vitest            |
+| `npm run test:e2e`     | Runs the end-to-end tests with Playwright  |
 | `npm run format`       | Formats files with oxfmt                   |
 | `npm run format:check` | Checks formatting without changing files   |
+
+## Tests
+
+- **Unit test** (`src/utils/recommend.test.ts`, Vitest): the `recommend` function returns only exact
+  matches, drops the least important answers when nothing matches and returns at most 3 products.
+- **End-to-end test** (`e2e/quiz.spec.ts`, Playwright): goes through the whole quiz in the browser,
+  checks the validation of an unanswered question and the recommended product, and restarts the quiz.
+  Playwright starts the dev server itself.
 
 ## Project structure
 
@@ -49,6 +64,8 @@ npm run dev
 | `src/data/products/products.ts`     | Type of a product                                       |
 | `src/locales/cs.json`               | All texts shown in the UI                               |
 | `src/utils/recommend.ts`            | Picks the recommended products from the answers         |
+| `src/utils/recommend.test.ts`       | Unit test of `recommend`                                |
+| `e2e/`                              | End-to-end tests (Playwright)                           |
 | `src/components/QuestionWizard`     | Holds the current step and answers, navigates the steps |
 | `src/components/QuestionStep`       | Reusable form step with validation                      |
 | `src/components/OptionCard`         | One selectable option (a radio button styled as a card) |
